@@ -12,22 +12,18 @@ Building the **COSMOS Ecosystem** 🚀
 
 ---
 
+### 🚀 My Projects
+| Project | What it does |
+|---|---|
+| 🤖 COSMOS Agent | Multi-language AI assistant |
+| 🩺 COSMOS Arogya | AI health app |
+| 🖐️ COSMOS Hand Controller | Control your PC with hand gestures |
+| 🪐 Solar System Explorer | Interactive 3D space explorer |
+
+---
+
 ### 📊 My GitHub Stats
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sathishyogesh20-del/sathishyogesh20-del/main/github-metrics.svg" alt="GitHub metrics" />
 </div>
-<!--
-**sathishyogesh20-del/sathishyogesh20-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
