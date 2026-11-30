@@ -2,8 +2,8 @@
 
 
 <img src="https://raw.githubusercontent.com/sathishyogesh20-del/sathishyogesh20-del/main/me.png" width="260" alt="Yogesh" />
-# 👋 Hi, I'm Yogesh
 
+ 👋 Hi, I'm Yogesh
 **Aspiring Developer | Web • AI • Python • Apps**
 
 Building the **COSMOS Ecosystem** 🚀
