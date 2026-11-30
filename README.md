@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="Confident_Tech_Portfolio_Portrait.png" width="260" alt="Yogesh" />
 
+<img src="https://raw.githubusercontent.com/sathishyogesh20-del/sathishyogesh20-del/main/me.png" width="260" alt="Yogesh" />
 # 👋 Hi, I'm Yogesh
 
 **Aspiring Developer | Web • AI • Python • Apps**
